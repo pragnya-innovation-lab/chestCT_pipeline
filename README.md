@@ -139,7 +139,7 @@ The 2D residual U-Net was trained for 30 epochs using a combined Dice and weight
 | Final training loss | 0.1527 |
 | Initial training loss | Approximately 1.05 |
 
-![Training loss and validation Dice over 30 epochs](assets/segmentation-training.png)
+![Training loss and validation Dice over 30 epochs](figure/segmentation-training.png)
 
 Training loss decreased throughout the run, while the validation Dice generally improved despite fluctuations. The best validation Dice was achieved at epoch 30. These results describe segmentation performance on the validation set; independent test-set and classification results are not reported here.
 
