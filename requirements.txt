@@ -1,0 +1,11 @@
+# nnU-Net itself is installed from source (see README). Versions below are the ones the project was run with.
+# Install PyTorch separately for your CUDA version: https://pytorch.org/get-started/locally/
+nnunetv2>=2.8.1
+nibabel
+numpy
+scipy
+scikit-image
+SimpleITK
+pydicom
+batchgenerators>=0.25.5
+idc-index          # only for download_missing_lidc.py

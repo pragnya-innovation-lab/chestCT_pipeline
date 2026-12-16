@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.nii
+*.nii.gz
+*.dcm
+*.mat
+.venv/
